@@ -1,6 +1,6 @@
 {
   "name": "@eeacms/volto-eea-map",
-  "version": "7.0.1",
+  "version": "7.1.0",
   "description": "@eeacms/volto-eea-map: Volto add-on",
   "main": "src/index.js",
   "author": "European Environment Agency: IDM2 A-Team",
@@ -33,7 +33,8 @@
     "jsoneditor": "10.1.0",
     "lodash": "4.17.21",
     "react-color": "~2.19.3",
-    "react-querybuilder": "6.5.5"
+    "react-querybuilder": "6.5.5",
+    "uuid": "^8.3.2"
   },
   "devDependencies": {
     "@babel/preset-env": "7.24.6",
